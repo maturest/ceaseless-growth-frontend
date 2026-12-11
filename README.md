@@ -107,6 +107,7 @@ jsconfig.json            # @/ 路径别名与编辑器识别
 .husky/                  # Git 钩子（npm install 后初始化）
 package.json             # 依赖清单与脚本
 package-lock.json        # 执行 npm install 后生成，建议提交
+CODEBUDDY.md             # CodeBuddy 协作总纲与红线
 README.md                # 本文档
 unpackage/               # 构建与运行产物，已忽略
 ```
