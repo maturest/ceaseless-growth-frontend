@@ -1,0 +1,6 @@
+{
+  "name": "ceaseless-growth-frontend",
+  "version": "1.0.0",
+  "description": "uni-app x 蒸汽模式 H5 前端，对接 ceaseless-growth 后端 API",
+  "private": true
+}
