@@ -1,5 +1,8 @@
 unpackage/
 node_modules/
+*.log
+coverage/
+.env.local
 .DS_Store
 .hbuilderx/
 .hbuilderv/

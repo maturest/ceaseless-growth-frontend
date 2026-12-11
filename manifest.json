@@ -65,7 +65,7 @@
 	},
 	"web": {
 		"router": {
-			"mode": ""
+			"mode": "history"
 		}
 	}
 }
